@@ -1,5 +1,5 @@
 Name:           legendary
-Version:        0.20.46
+Version:        0.20.47
 Release:        1.playtron
 Summary:        Free and open-source replacement for the Epic Games Launcher
 BuildArch:      noarch
@@ -57,6 +57,9 @@ done
 
 
 %changelog
+* Wed Dec 30 2026 Ericky Dos Santos <21248862+Ericky14@users.noreply.github.com> 0.20.47-1.playtron
+- Update version
+
 * Wed Dec 23 2026 Ericky Dos Santos <21248862+Ericky14@users.noreply.github.com> 0.20.46-1.playtron
 - Update version
 
